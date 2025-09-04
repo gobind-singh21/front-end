@@ -1,0 +1,16 @@
+<div class="container" *ngIf="employee">
+  <h2>Employee Details</h2>
+  <div class="detail-item">
+    <strong>ID:</strong> {{ employee.id }}
+  </div>
+  <div class="detail-item">
+    <strong>Name:</strong> {{ employee.name }}
+  </div>
+  <div class="detail-item">
+    <strong>Role:</strong> {{ employee.role }}
+  </div>
+  <div class="detail-item">
+    <strong>Location:</strong> {{ employee.location }}
+  </div>
+  <button class="btn btn-back" [routerLink]="['/employees']">Back to List</button>
+</div>

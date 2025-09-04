@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>{{ isEditMode ? 'Edit' : 'Add' }} Employee</h2>
+  <form (ngSubmit)="saveEmployee()">
+    <div class="form-field">
+      <label for="name">Name</label>
+      <input type="text" id="name" [(ngModel)]="employee.name" name="name" required>
+    </div>
+    <div class="form-field">
+      <label for="role">Role</label>
+      <input type="text" id="role" [(ngModel)]="employee.role" name="role" required>
+    </div>
+    <div class="form-field">
+      <label for="location">Location</label>
+      <input type="text" id="location" [(ngModel)]="employee.location" name="location" required>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="btn btn-save">Save</button>
+      <button type="button" class="btn btn-cancel" [routerLink]="['/employees']">Cancel</button>
+    </div>
+  </form>
+</div>

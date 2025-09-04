@@ -1,0 +1,18 @@
+.container {
+  font-family: sans-serif;
+}
+
+.detail-item {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.btn-back {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  background-color: #6c757d;
+}

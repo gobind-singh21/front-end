@@ -1,0 +1,40 @@
+.container {
+  font-family: sans-serif;
+  width: 50%;
+}
+
+.form-field {
+  margin-bottom: 15px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.form-actions {
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-save {
+  background-color: #007bff;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  margin-left: 10px;
+}
